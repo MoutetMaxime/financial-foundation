@@ -1,0 +1,56 @@
+# --- OS: macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.pyc
+*$py.class
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+.conda/
+*.env
+
+# --- Build / Packaging ---
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+
+# --- Logs ---
+*.log
+
+# --- Editor: VS Code / Cursor ---
+.vscode/
+.history/
+*.code-workspace
+
+# --- Others ---
+*.swp
+*.swo
+*.tmp
+*.temp

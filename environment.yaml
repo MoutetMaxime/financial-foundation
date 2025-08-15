@@ -1,0 +1,25 @@
+name: nvidia_stock
+channels:
+  - defaults
+dependencies:
+  - python=3.12.11
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - scipy
+  - jupyterlab
+  - ipython
+  - ipykernel
+  - statsmodels
+  - tqdm
+  - requests
+  - beautifulsoup4
+  - lxml
+  - yfinance
+  - pip
+  - pip:
+      - ta
+      - plotly
+      - nbformat
