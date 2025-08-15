@@ -1,0 +1,30 @@
+[project]
+name = "nvidia-stock"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Maxime Moutet",email = "maxime.moutet@gmx.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy (>=2.3.2,<3.0.0)",
+    "pandas (>=2.3.1,<3.0.0)",
+    "scikit-learn (>=1.7.1,<2.0.0)",
+    "matplotlib (>=3.10.5,<4.0.0)",
+    "seaborn (>=0.13.2,<0.14.0)",
+    "yfinance (>=0.2.65,<0.3.0)",
+    "ta (>=0.11.0,<0.12.0)"
+]
+
+package-mode = false
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.dev.dependencies]
+jupyter = "^1.1.1"
+pytest = "^8.4.1"
+
